@@ -31,7 +31,7 @@ The project is divided amongst 4 girls based on the features.
    5. Algo to decide orders for all the delivery men - 02/28
    6. Scheduling orders for each delivery man - 03/11
    7. Displaying order of deliveries for each delivery man - 03/17
-   8. Abilty to update status after each delivery - 03/17
+   8. Abilty to update status after each delivery - 03/18
 
 3. **Screen for the Corporate employee, owner - Sindhura**
    Tasks:
