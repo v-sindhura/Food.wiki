@@ -25,11 +25,11 @@ The project is divided amongst 4 girls based on the features.
    Tasks:
    1. Front end code for the screen to be displayed till all the orders are ready to ship - 02/11
    2. Front end code  for the screen to be displayed after all the orders are ready to ship - 02/13
-   3. Allocate random orders to each delivery man and ability to update status(REST API and DB integration for statuses) - 02/20 
+   3. Allocate random orders to each delivery man and ability to update status(REST API and DB integration for statuses) - 02/24 
    (should be inline with Sindhura's task 3)
-   4. Generate Graph with 30 locations and distances - 02/22
-   5. Algo to decide orders for all the delivery men - 02/28
-   6. Scheduling orders for each delivery man - 03/11
+   4. Generate Graph with 30 locations and distances - 03/08
+   5. Algo to decide orders for all the delivery men - 03/10
+   6. Scheduling orders for each delivery man - 03/15
    7. Displaying order of deliveries for each delivery man - 03/17
    8. Abilty to update status after each delivery - 03/18
 
