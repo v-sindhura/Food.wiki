@@ -45,9 +45,9 @@ The project is divided amongst 4 girls based on the features.
 
 4. **Screen for Chefs, owner - Vijaya**
    Tasks
-   1. Front end code for the screen to be displayed till all the orders are placed (till 11 am) - 02/11
+   1. Front end code for the screen to be displayed till all the orders are placed (till 11 am) - 02/11 
    2. Front end code for the screen to be displayed once all the order are placed (should be visible at 11 am) - 02/13
-   3. Ability to mark the status as preparing for an order, mark status as ready to ship once the order is ready (REST API and DB integration for statuses) - 02/20 (should be inline with Sindhura's task 3)
-   4. Front end, back end integration - 02/24
-   5. Keep computing overall order status for all the placed orders and notify delivery man screen once all the orders are ready to ship (logic needs to be decided 1st) - 02/28
-   6. screen to display once all the orders are ready to ship (can be the 1st screen too, to be decided later) - 03/03
+   3. Ability to mark the status as preparing for an order, mark status as ready to ship once the order is ready (REST API and DB integration for statuses) - 02/20 (should be in line with Sindhura's task 3) (Done)
+   4. Front end, back end integration - 02/24 (Done)
+   5. Keep computing overall order status for all the placed orders and notify delivery man screen once all the orders are ready to ship (logic needs to be decided 1st) - 02/28 (Done)
+   6. screen to display once all the orders are ready to ship (can be the 1st screen too, to be decided later) - 03/03 (Still working)
