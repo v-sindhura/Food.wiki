@@ -13,13 +13,13 @@ The project is divided amongst 4 girls based on the features.
 1. **Login/ Sign up for the all users, owner: Pranitha**
     Tasks:
     1. Front end code. Completion date- 02/11
-    2. Creating data bases and insert data for users for employee companies (30 supported locations)  - 02/16 
+    2. Creating databases and insert data for users for employee companies (30 supported locations)  - 02/16 
     3. Insert data for the available chefs - 02/17
     4. Insert data for the delivery guys (only 3 but can be more in future) 02/18
     5. REST API for user validation  - 02/23
     6. Front end-back end integration & Redirection to various pages based on the user type - 03/09
-    7. Should not allow to login if the user type is employee after 11 am. show an eror message - 03/12
-    8. User authentication/passward checks - 03/16
+    7. (pending)Should not allow to login if the user type is employee after 11 am. show an error message - 03/12
+    8. (pending) User authentication/password checks - 03/16
 
 2. **Screen for the delivery man, owner - Mounika**
    Tasks:
@@ -31,7 +31,7 @@ The project is divided amongst 4 girls based on the features.
    5. Algo to decide orders for all the delivery men - 03/10(pending)
    6. Scheduling orders for each delivery man - 03/15(pending)
    7. Displaying order of deliveries for each delivery man - 03/06
-   8. Abilty to update status after each delivery - 03/06
+   8. Ability to update status after each delivery - 03/06
 
 3. **Screen for the Corporate employee, owner - Sindhura**
    Tasks:
