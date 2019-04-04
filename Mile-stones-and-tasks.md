@@ -39,7 +39,7 @@ The project is divided amongst 4 girls based on the features.
    2. Nav bar creation, cart creation - 02/15
    3. Placing the order, DB insertion with order details - 02/19
    3. Order tracking - 02/24
-   4. Calculate cost of order - 03/26
+   4. Calculate cost of order - 03/26(pending)
    5. Disable place order button after 11 am - 02/28
    6. Back end- front end integ - 03/07
 
